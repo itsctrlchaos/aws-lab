@@ -6,6 +6,12 @@
 
 In this lab, we use AWS Emulator to simulate DynamoDB APIs on a laptop, ask Codex to create a Python app, and turn it into a local web dashboard. You'll see table creation, reads, writes, updates, deletes, validation errors, and a browser UI.
 
+## How AWS Emulator Works
+
+This short animation follows an AWS API request from a local application through the AWS Emulator to simulated DynamoDB data. It is a visual explanation, not a recording of real AWS infrastructure.
+
+https://github.com/user-attachments/assets/e77ec1a9-ca9f-41b2-b675-44e0692b19c2
+
 **Watch the CTRL+CHAOS video:** _Add video URL after publication._  
 **Source for the app:** This repository currently hosts the walkthrough, **not** the Python/Flask source. Follow the Codex prompts below to generate your own version. The exact source should be published separately before advertising a one-command clone-and-run experience.
 
